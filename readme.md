@@ -210,7 +210,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](./LICEN
 
 <div align="center">
 
-**Built with ❤️ using Microsoft Power BI**
+**Built with ❤️ By QadeerDev using Microsoft Power BI**
 
 [⭐ Star this repo](https://github.com/your-username/cardiometabolic-dashboard) • [🐛 Report Bug](https://github.com/your-username/cardiometabolic-dashboard/issues) • [💡 Request Feature](https://github.com/your-username/cardiometabolic-dashboard/issues/new)
 
